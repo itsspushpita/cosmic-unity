@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: cosmic-unity
+    runtime: static
+    buildCommand: npm install --legacy-peer-deps && npm run build
+    staticPublishPath: ./dist

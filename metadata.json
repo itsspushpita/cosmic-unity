@@ -1,0 +1,6 @@
+{
+  "name": "Cosmic Unity — Sneaker Colourway Selector",
+  "description": "Full-screen interactive colourway selector hero for the Nike Cosmic Unity basketball sneaker with 12 animated themes, tactile controls, and add-to-bag physics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
