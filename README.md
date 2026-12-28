@@ -1,10 +1,18 @@
 # Cosmic Unity — Sneaker Colourway Selector
 
-Interactive sneaker colourway selector built with React, TypeScript, Vite, and Tailwind CSS.
+An interactive sneaker colourway selector web app built with **React**, **TypeScript**, **Vite**, and **Tailwind CSS**.
+
+## Tech Stack
+
+- **Frontend:** React 19, TypeScript
+- **Styling:** Tailwind CSS v4
+- **Build Tool:** Vite 8
+- **Icons:** Lucide React
+- **Deployment:** Render static site (`render.yaml`)
 
 ## Run Locally
 
-**Prerequisites:** Node.js
+**Prerequisites:** Node.js (v18+)
 
 1. Install dependencies:
    ```bash
@@ -14,11 +22,19 @@ Interactive sneaker colourway selector built with React, TypeScript, Vite, and T
    ```bash
    npm run dev
    ```
-3. Build for production:
+3. Type-check:
+   ```bash
+   npm run lint
+   ```
+4. Build for production:
    ```bash
    npm run build
    ```
 
 ## Deploy on Render
 
-This repository includes a `render.yaml` Blueprint configured as a Render static site (`staticPublishPath: ./dist`).
+This repository includes a `render.yaml` Blueprint configured as a Render static site (`staticPublishPath: ./dist`). Connect this repository to Render as a Blueprint to deploy.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
