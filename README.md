@@ -1,5 +1,7 @@
 # Cosmic Unity — Sneaker Colourway Selector
 
+Personal concept project, not affiliated with Nike.
+
 An interactive sneaker colourway selector web app built with **React**, **TypeScript**, **Vite**, and **Tailwind CSS**.
 
 ## Tech Stack
