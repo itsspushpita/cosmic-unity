@@ -1,8 +1,12 @@
 # Cosmic Unity — Sneaker Colourway Selector
 
+**Live Demo:** [cosmic-unity.onrender.com](https://cosmic-unity.onrender.com)
+
 Personal concept project, not affiliated with Nike.
 
 An interactive sneaker colourway selector web app built with **React**, **TypeScript**, **Vite**, and **Tailwind CSS**.
+
+![Cosmic Unity — Cosmic Dusk colourway](docs/screenshot-cosmic-dusk.png)
 
 ## Tech Stack
 
@@ -35,7 +39,7 @@ An interactive sneaker colourway selector web app built with **React**, **TypeSc
 
 ## Deploy on Render
 
-This repository includes a `render.yaml` Blueprint configured as a Render static site (`staticPublishPath: ./dist`). Connect this repository to Render as a Blueprint to deploy.
+This repository includes a `render.yaml` Blueprint configured as a Render static site (`staticPublishPath: ./dist`) with `NPM_CONFIG_LEGACY_PEER_DEPS=true`. Connect this repository to Render as a Blueprint to deploy.
 
 ## License
 
